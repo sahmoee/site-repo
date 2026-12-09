@@ -14,3 +14,6 @@
 /tools/*                 /404.html  404!
 /netlify/*               /404.html  404!
 /content/img/recipes/README.txt  /404.html  404!
+
+# Stocked invite fallback; the one-use token stays in the URL fragment.
+/join/*  /join/index.html  200

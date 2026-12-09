@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "5DV5N49VG8.com.sowens.Stocked",
+        "paths": [
+          "/join/*"
+        ]
+      }
+    ]
+  }
+}
