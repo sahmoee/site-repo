@@ -1,0 +1,201 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Third-Party Notices — Stocked for Mac</title><link rel="stylesheet" href="style.css"><link rel="canonical" href="https://sowensstudios.com/apps/stocked/mac/third-party-notices"></head><body><nav class="nav"><div><a class="brand" href="./">Stocked for Mac</a><span class="links"><a href="support">Support</a><a href="privacy">Privacy</a><a href="license">License</a></span></div></nav><main><div class="markdown-heading"><h1 class="heading-element">StockedMac Third-Party Notices</h1><span id="stockedmac-third-party-notices"></span></div>
+<div class="markdown-heading"><h2 class="heading-element">Cooklang Federation connection — September 5, 2026</h2><span id="cooklang-federation-connection--september-5-2026"></span></div>
+<p>Thanks to the Cooklang Federation contributors (<a href="https://github.com/cooklang/federation">https://github.com/cooklang/federation</a>) and
+the community index at <a href="https://recipes.cooklang.org" rel="nofollow">https://recipes.cooklang.org</a>. Stocked's original HTTP client reads the
+documented search and recipe endpoints. No Federation server code, assets, database or package
+is bundled. The upstream server is GPLv3: <a href="https://github.com/cooklang/federation/blob/main/LICENSE">https://github.com/cooklang/federation/blob/main/LICENSE</a>.
+That license does not license indexed recipes. Private imports retain recipe-declared credits and
+separately identify collection curators. Public sharing is disabled for this connection.</p>
+<div class="markdown-heading"><h2 class="heading-element">Recipe export compatibility</h2><span id="recipe-export-compatibility"></span></div>
+<p>The original Swift migration readers acknowledge Mealie, Tandoor Recipes, Paprika Recipe Manager
+and Recipya. <code>KITCHEN_MIGRATION_FORMATS.md</code> records supported formats and pinned producer references.
+No code or artwork from those applications is bundled by these readers. Referenced Mealie source
+uses AGPLv3, Tandoor uses AGPLv3 with Commons Clause, and Recipya uses GPLv3; Paprika is proprietary.
+Those software licenses do not license imported recipes or photos. Retain each creator's actual
+credits and require the existing public-sharing permission before catalogue publication.</p>
+<div class="markdown-heading"><h2 class="heading-element">Archive migration and watched folder (September 5, 2026)</h2><span id="archive-migration-and-watched-folder-september-5-2026"></span></div>
+<p>The bounded archive reader and recipe migration adapters are independently written Swift.
+They read documented export formats from Mealie, Tandoor Recipes, Paprika Recipe Manager and
+Recipya; no application source from these projects is copied or linked. Recipe authors and image
+owners retain their rights. Original author, source, supplied license and photo credits travel with
+each reviewed recipe; importing an archive does not grant public redistribution permission.</p>
+<p>ZIP format credit: <strong>PKWARE</strong>, <a href="https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT" rel="nofollow">APPNOTE ZIP specification</a>.
+Deflate/gzip decoding uses Apple's system-provided zlib, by <strong>Jean-loup Gailly and Mark Adler</strong>,
+under the <a href="https://zlib.net/zlib_license.html" rel="nofollow">zlib license</a>. No separate zlib copy is bundled by
+this batch. These links also appear in File → Import Center → Portable recipes.</p>
+<p>The folder inbox uses Apple's security-scoped bookmarks and reads only the folder selected by
+the user. It queues file metadata and hashes locally; it neither uploads nor approves recipes.</p>
+<div class="markdown-heading"><h2 class="heading-element">Portable recipe files (September 5, 2026)</h2><span id="portable-recipe-files-september-5-2026"></span></div>
+<p>The new Swift file importer/exporter is original code, adding no packaged dependency. It credits
+the <strong>Cooklang contributors</strong> for the supported recipe format (<a href="https://cooklang.org/docs/spec/" rel="nofollow">https://cooklang.org/docs/spec/</a>;
+MIT specification repository <a href="https://github.com/cooklang/spec">https://github.com/cooklang/spec</a>) and <strong>Schema.org contributors</strong> for
+the Recipe vocabulary (<a href="https://schema.org/Recipe" rel="nofollow">https://schema.org/Recipe</a>). No Cooklang parser source is bundled. The shared
+Swift Cooklang implementation is maintained identically in Stocked iOS and StockedMac.</p>
+<p>Recipe authors, publisher links, supplied license terms and image credits are displayed during
+review and retained through exports/publication. Raw imported files and their arbitrary metadata
+remain private. A file or source URL does not confer redistribution rights; public import requires
+the operator's explicit sharing/rights confirmation. Text exports keep photo URLs/credits; full
+application backups retain the photo assets. Credits are visible in File → Import Center.</p>
+<p>Mealie, Tandoor Recipes, KitchenOwl and Grocy informed the portability and review workflow;
+their application code is not copied or bundled by this batch. Existing components below keep
+their own notices and license requirements unchanged.</p>
+<p>StockedMac bundles a local recipe parser built with Python and the packages below. Each project remains governed by its own license. Exact source versions are recorded in the release build environment and should be archived with each release.</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th align="right">Audited version</th>
+<th>License</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Python</td>
+<td align="right">3.14</td>
+<td>Python Software Foundation License</td>
+</tr>
+<tr>
+<td>recipe-scrapers</td>
+<td align="right">15.11.0</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>beautifulsoup4</td>
+<td align="right">4.15.0</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>soupsieve</td>
+<td align="right">2.9.1</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>requests</td>
+<td align="right">2.34.2</td>
+<td>Apache-2.0</td>
+</tr>
+<tr>
+<td>urllib3</td>
+<td align="right">2.7.0</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>certifi</td>
+<td align="right">2026.7.22</td>
+<td>MPL-2.0</td>
+</tr>
+<tr>
+<td>charset-normalizer</td>
+<td align="right">3.4.9</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>idna</td>
+<td align="right">3.18</td>
+<td>BSD-3-Clause</td>
+</tr>
+<tr>
+<td>extruct</td>
+<td align="right">0.18.0</td>
+<td>BSD-3-Clause-compatible project license; verify packaged license text at release</td>
+</tr>
+<tr>
+<td>lxml</td>
+<td align="right">6.1.1</td>
+<td>BSD-3-Clause</td>
+</tr>
+<tr>
+<td>lxml-html-clean</td>
+<td align="right">0.4.5</td>
+<td>BSD-3-Clause</td>
+</tr>
+<tr>
+<td>html5lib</td>
+<td align="right">1.1</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>html-text</td>
+<td align="right">0.7.1</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>webencodings</td>
+<td align="right">0.5.1</td>
+<td>BSD</td>
+</tr>
+<tr>
+<td>rdflib</td>
+<td align="right">7.6.0</td>
+<td>BSD-3-Clause</td>
+</tr>
+<tr>
+<td>pyRdfa3</td>
+<td align="right">3.6.5</td>
+<td>W3C-compatible project license; verify packaged license text at release</td>
+</tr>
+<tr>
+<td>mf2py</td>
+<td align="right">2.0.1</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>isodate</td>
+<td align="right">0.7.2</td>
+<td>BSD-3-Clause</td>
+</tr>
+<tr>
+<td>pyparsing</td>
+<td align="right">3.3.2</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>six</td>
+<td align="right">1.17.0</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>w3lib</td>
+<td align="right">2.4.1</td>
+<td>BSD-3-Clause</td>
+</tr>
+<tr>
+<td>typing-extensions</td>
+<td align="right">4.16.0</td>
+<td>PSF-2.0</td>
+</tr>
+<tr>
+<td>packaging</td>
+<td align="right">26.2</td>
+<td>Apache-2.0 OR BSD-2-Clause</td>
+</tr>
+<tr>
+<td>PyInstaller bootloader</td>
+<td align="right">6.21.0</td>
+<td>GPL-2.0-or-later with the PyInstaller exception permitting distribution of non-free programs</td>
+</tr>
+<tr>
+<td>altgraph</td>
+<td align="right">0.17.5</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>macholib</td>
+<td align="right">1.16.4</td>
+<td>MIT</td>
+</tr>
+</tbody>
+</table>
+<p>License files installed with the audited environment are preserved under <code>worker-build/.venv</code> during development. Authoritative project/source pages include:</p>
+<ul>
+<li><a href="https://www.python.org/about/legal/" rel="nofollow">https://www.python.org/about/legal/</a></li>
+<li><a href="https://github.com/hhursev/recipe-scrapers">https://github.com/hhursev/recipe-scrapers</a></li>
+<li><a href="https://www.crummy.com/software/BeautifulSoup/" rel="nofollow">https://www.crummy.com/software/BeautifulSoup/</a></li>
+<li><a href="https://requests.readthedocs.io/" rel="nofollow">https://requests.readthedocs.io/</a></li>
+<li><a href="https://lxml.de/" rel="nofollow">https://lxml.de/</a></li>
+<li><a href="https://pyinstaller.org/" rel="nofollow">https://pyinstaller.org/</a></li>
+</ul>
+<p>For the exact corresponding-source and license bundle for a shipped version, email <a href="mailto:support@sowensstudios.com">support@sowensstudios.com</a> with the app version and build number.</p>
+<p>When enabled, Open Food Facts database records are available under the Open Database License (ODbL), individual database contents under the Database Contents License, and product images under the Creative Commons Attribution-ShareAlike terms specified by Open Food Facts. OpenStreetMap data is available under ODbL and must be attributed to OpenStreetMap contributors. See <a href="https://openfoodfacts.github.io/documentation/docs/Product-Opener/api/tutorials/license-be-on-the-legal-side/" rel="nofollow">https://openfoodfacts.github.io/documentation/docs/Product-Opener/api/tutorials/license-be-on-the-legal-side/</a> and <a href="https://www.openstreetmap.org/copyright" rel="nofollow">https://www.openstreetmap.org/copyright</a>.</p>
+<p>Last reviewed: August 25, 2026.</p>
+</main><footer>© 2026 Sowens Studios · <a href="license">License</a> · <a href="support">Support</a></footer></body></html>
